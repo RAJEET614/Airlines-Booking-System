@@ -25,3 +25,4 @@ public class Booking {
     private double price;
 
 }
+console.log(b);
