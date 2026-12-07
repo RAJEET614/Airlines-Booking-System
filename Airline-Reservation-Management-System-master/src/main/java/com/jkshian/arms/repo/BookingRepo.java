@@ -13,3 +13,5 @@ public interface BookingRepo extends JpaRepository<Booking,Integer> {
 
 
 }
+console.log(rajeet);
+

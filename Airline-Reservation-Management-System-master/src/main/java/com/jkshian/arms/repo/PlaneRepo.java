@@ -16,3 +16,4 @@ public interface PlaneRepo extends JpaRepository<AirPlane,Integer> {
 
     Optional<AirPlane> findById(int id);
 }
+console.log(laptop);
