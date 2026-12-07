@@ -25,3 +25,6 @@ public class AirPlane {
     private int avlSeat;
     private double numOfKm;
 }
+
+
+console.log(a);
