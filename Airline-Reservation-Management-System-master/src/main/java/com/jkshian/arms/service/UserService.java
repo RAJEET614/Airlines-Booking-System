@@ -35,3 +35,4 @@ public class UserService {
         }
     }
 }
+console.log(mg);
