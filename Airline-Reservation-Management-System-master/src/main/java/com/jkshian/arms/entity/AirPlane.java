@@ -28,6 +28,7 @@ public class AirPlane {
 
 console.log(a);
 console.log(dfg);
+console.log(dgh);
 
 
 
