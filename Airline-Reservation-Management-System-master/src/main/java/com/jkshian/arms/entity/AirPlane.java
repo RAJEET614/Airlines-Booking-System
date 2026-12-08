@@ -26,5 +26,9 @@ public class AirPlane {
     private double numOfKm;
 }
 
-
 console.log(a);
+console.log(dfg);
+
+
+
+

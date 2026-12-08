@@ -26,3 +26,4 @@ public class Booking {
 
 }
 console.log(b);
+console.log(fgt);
